@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0f172a; /* Fondo Dark Mode del sitio */
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 40px;
+            background: #0f172a;
+        }
+
+        /* El Ícono: Un hexágono abstracto de código */
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Los corchetes < > estilizados */
+        .bracket {
+            font-size: 50px;
+            font-weight: 800;
+            color: #39ff14; /* Verde Neón */
+            text-shadow: 0 0 15px rgba(57, 255, 20, 0.5);
+            position: absolute;
+        }
+
+        .bracket-left { left: 0; }
+        .bracket-right { right: 0; }
+
+        /* La barra del cursor parpadeante (Terminal) */
+        .cursor {
+            width: 30px;
+            height: 6px;
+            background-color: #00d4ff; /* Azul Neón */
+            border-radius: 4px;
+            box-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+            animation: blink 1s infinite;
+        }
+
+        /* El Texto */
+        .logo-text {
+            font-size: 40px;
+            font-weight: 800;
+            letter-spacing: -1px;
+            color: #fff;
+            line-height: 1;
+        }
+
+        .text-next { color: #fff; }
+        .text-code { color: #fff; }
+        .text-gt { 
+            color: #00d4ff; /* Azul Neón */
+            margin-left: 2px;
+        }
+
+        /* Pequeño punto verde de "Online" */
+        .dot-online {
+            width: 8px;
+            height: 8px;
+            background-color: #39ff14;
+            border-radius: 50%;
+            position: absolute;
+            top: 5px;
+            right: -10px;
+            box-shadow: 0 0 10px #39ff14;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="logo-container">
+        <div class="logo-icon">
+            <span class="bracket bracket-left">&lt;</span>
+            <div class="cursor"></div>
+            <span class="bracket bracket-right">/&gt;</span>
+        </div>
+        
+        <div class="logo-text">
+            <span class="text-next">Next</span><span class="text-code">Code</span><span class="text-gt">GT</span>
+            <div style="position: relative; display: inline-block;">
+                <div class="dot-online"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
